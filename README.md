@@ -13,6 +13,8 @@ It has to be served. Opening `index.html` as a file won't load the models.
 ## Host it
 GitHub Pages serves `docs/` from this repository. To host it elsewhere, upload everything in `docs/` to any static host. There is no server code and nothing to build. All paths are relative, so it works in a subfolder such as `/terra/`. The app is about 475 MB, and no file is over 20 MB. A visitor downloads one 55 MB model when they start drawing, and nothing that size before then.
 
+After changing `docs/terra.css` or `docs/terra.js`, run `python3 version.py` before committing, so browsers pick up the new files at once.
+
 ## What's here
 | Folder | What it is |
 |---|---|
