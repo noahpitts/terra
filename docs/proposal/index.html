@@ -42,9 +42,9 @@
     <nav>
         <ul>
             <li class="nav-title"><a href="#cover" class="nav-title">terra</a></li>
-            <li><a href="#glossary">glossary</a></li>
+            <!-- <li><a href="#glossary">glossary</a></li> -->
             <li><a href="#annotated-bibliography">bibliography</a></li>
-            <li><a href="#site-description">site</a></li>
+            <!-- <li><a href="#site-description">site</a></li> -->
             <li><a href="#research-methods">methods</a></li>
             <li><a href="#precedent-analysis">precedent</a></li>
             <li><a href="#theoretical-framework">framework</a></li>
@@ -62,8 +62,7 @@
         <blockquote>
             <p>This report outlines the framework for my joint university thesis in Architecture and Landscape
                 Architecture at the University of California, Berkeley. The thesis will use techniques in new media and
-                machine learning to explore ways that generative design methods of landscape and architectural and
-                form. The product of the thesis will be a set of generative adversarial models trained on GIS datasets
+                machine learning to explore ways that generative design methods of landscape and architectural form. The product of the thesis will be a set of generative adversarial models trained on GIS datasets
                 and incorporated into a web-based application for inference and generations of synthetic form. The
                 application will explore the potential for expanding methods of digital design practice and integrating
                 current AI using conditional inference on the machine learning models through a custom browser-based
@@ -261,7 +260,7 @@
 
     <!-- ABSTRACT -->
     <div class="break" id="abstract-section">
-        <h2>abstact</h2>
+        <h2>abstract</h2>
         <section>
             <p>Research in Artificial Intelligence and Machine Learning has entered a phase of rapid growth over the
                 past decade and with the inclusion of abundant data sources and deep networks, new models are being
@@ -287,7 +286,7 @@
                 application (at least published) of these tools to real world examples in the design professions such
                 as architecture, either exploring the potentials for design exploration or for more directed design
                 problem solving. The intent of this thesis is to implement a series of GANs3 to explore the relevance
-                and potential for incorporation in to the future of design practice. While GANs are still in an
+                and potential for incorporation into the future of design practice. While GANs are still in an
                 extremely early area of research and development, I will be using them to ask fundamental questions of
                 artificial architectural expression such as synthetic tectonics, phenomenology, and representation.</p>
         </section>
@@ -340,50 +339,50 @@
             <br/>
             <br/>
 
-            <p>With the rising use of computational techniques across many disiplines, generative design is becoming a signiifcant strategy in the design professions. Traditionally generative strategies have relied on discrete computational methods analogous to more process driven techniques, although substituting the redundant operations with more complicated procedures. In some cases such as the use of genetic algorithms, substantial computation is dedicated to the iterative processes that are required. Similar to the computational advances that are taking place in other fields, such as the physical sciences and within engineering diciplines, some of these more 'brute force' tactics are being replaced with machine learning, opening up an new window of inquiry into practice. The rising influence of machine learning within the broader study of artificial intelligence has allowed many problems to be framed from a completeley different angle.</p> 
+            <p>With the rising use of computational techniques across many disciplines, generative design is becoming a significant strategy in the design professions. Traditionally generative strategies have relied on discrete computational methods analogous to more process driven techniques, although substituting the redundant operations with more complicated procedures. In some cases such as the use of genetic algorithms, substantial computation is dedicated to the iterative processes that are required. Similar to the computational advances that are taking place in other fields, such as the physical sciences and within engineering disciplines, some of these more 'brute force' tactics are being replaced with machine learning, opening up a new window of inquiry into practice. The rising influence of machine learning within the broader study of artificial intelligence has allowed many problems to be framed from a completely different angle.</p> 
             
-            <p>Perhaps one of the most tangible contemporary examples of this shift has been seen in the rapid and recent development of self-driving cars. In this context, following more traditional discrete computational tactics would require a designer/programmer to confront the reality of encoding a potentially infinite number of conditional rule sets for the autonomous vehicle's behavior to follow. Instead however, the the complicated rule sets are replaced with rather standard training algorithms that crunch through abundant training data. The training data latently encodes signals that would otherwise need to be hard coded. The objective of the machine learning algorithm is to effectivley learn these signals in the data and produce a predictive models. In this sense, the computers intelegence, or ablitily to make make decisions in a changing environment, resembles more of a probability density function rather than a rule set. And the required inputs for the training of such a model relies on the span of the data, rather than in the completness of any enumerable rule set.</p>
+            <p>Perhaps one of the most tangible contemporary examples of this shift has been seen in the rapid and recent development of self-driving cars. In this context, following more traditional discrete computational tactics would require a designer/programmer to confront the reality of encoding a potentially infinite number of conditional rule sets for the autonomous vehicle's behavior to follow. Instead however, the complicated rule sets are replaced with rather standard training algorithms that crunch through abundant training data. The training data latently encodes signals that would otherwise need to be hard coded. The objective of the machine learning algorithm is to effectively learn these signals in the data and produce a predictive model. In this sense, the computer's intelligence, or ability to make decisions in a changing environment, resembles more of a probability density function rather than a rule set. And the required inputs for the training of such a model relies on the span of the data, rather than in the completeness of any enumerable rule set.</p>
 
-            <p>The power of machine learning is not domain specific however, but rather maluable in it's application. In a sense, any dataset may contain valid signals that can provide the basis for the creation of a predictive model. In the design professions there are many potential application that researchers will strive to uncover over the coming years as this new field takes shape and extends it's reach. The following sub-sections will elaborate on generative design practices, strating with a generalization of what I am calling adaptive-iterative design, or the more traditional practice of generative design. I will then provide a primer in machine learning, and in particular deep learning, from which we can use to understand the basis for what I believe to be the theoretical framework for a generative design process driven by machine learning. This process I am calling conditional-inference design. Here I will expand on some of the core issues that are present in design processes and the human-computer relationships that are required by this new paradigm shift. This framework will serve as the building block to analyze and discuss the various pieces that are required to come together for a ML generative design process. Furthermore, it will also serve loosly as a generalized diagram of the application architecture for terra. The research methods section will touch more precisley on some of the more technical implementation strategies.</p>
+            <p>The power of machine learning is not domain specific however, but rather malleable in its application. In a sense, any dataset may contain valid signals that can provide the basis for the creation of a predictive model. In the design professions there are many potential applications that researchers will strive to uncover over the coming years as this new field takes shape and extends its reach. The following sub-sections will elaborate on generative design practices, starting with a generalization of what I am calling adaptive-iterative design, or the more traditional practice of generative design. I will then provide a primer in machine learning, and in particular deep learning, from which we can use to understand the basis for what I believe to be the theoretical framework for a generative design process driven by machine learning. This process I am calling conditional-inference design. Here I will expand on some of the core issues that are present in design processes and the human-computer relationships that are required by this new paradigm shift. This framework will serve as the building block to analyze and discuss the various pieces that are required to come together for an ML generative design process. Furthermore, it will also serve loosely as a generalized diagram of the application architecture for terra. The research methods section will touch more precisely on some of the more technical implementation strategies.</p>
         </section>
 
         <h3>Adaptive-Iterative Design</h3>
         <section>
-            <p>To best understand a machine learning driven design process, it is first important to describe the alternative approach to generative design, the adaptive-iterative aproach. The adaptive-iterative approach is the domanant approach and one that incorporates most of the generative design workflows in practice today. Adaptive-iteration is algorithmic in nature and is most generaly centered around a rule set paradigm. However the rule set as an abstract concept can take many forms and can be incorporated into the workflow through a variety of methods. The intention of this section is not to provide an exhaustive list of adaptive-iterative methodologies, but rather to outline the general form that this paradigm takes and to diagram it's core parts.</p>
+            <p>To best understand a machine learning driven design process, it is first important to describe the alternative approach to generative design, the adaptive-iterative approach. The adaptive-iterative approach is the dominant approach and one that incorporates most of the generative design workflows in practice today. Adaptive-iteration is algorithmic in nature and is most generally centered around a rule set paradigm. However the rule set as an abstract concept can take many forms and can be incorporated into the workflow through a variety of methods. The intention of this section is not to provide an exhaustive list of adaptive-iterative methodologies, but rather to outline the general form that this paradigm takes and to diagram its core parts.</p>
             
             <img src="img/generative-iterative-design-diagram.svg">
             <figure>Figure 1: Diagram of the adaptive-iterative approach to generative design</figure>
             <br/>
 
-            <p><em>Figure 1</em> depicts a generalized diagram of the adaptive-iterative approach. Here, the design process starts with an idea. This may take many different forms, but in general incorporates some problem statement along with a general strategy for solving that problem. <em>Figure 2</em> is depicting a working example of some of the stages of this diagram. The example is using a generative design process to design and evaluate a programing exercise for a mid-rise building in singapore. This example will be used to demonstrate some of the stages of the diagram. </p>
+            <p><em>Figure 1</em> depicts a generalized diagram of the adaptive-iterative approach. Here, the design process starts with an idea. This may take many different forms, but in general incorporates some problem statement along with a general strategy for solving that problem. <em>Figure 2</em> is depicting a working example of some of the stages of this diagram. The example is using a generative design process to design and evaluate a programming exercise for a mid-rise building in Singapore. This example will be used to demonstrate some of the stages of the diagram. </p>
             
-            <p>The idea stage is typically contained in a high-level discription and is not machine interpretable or easily computable. The abstraction process moves data from the idea stage to the rule set stage by encapsulating the high-level problem statement into a set of discritizable rules. For some methods or algorithms such as constraint satifaction as used in <em>Figure 2</em>, the idea is abstracted into formal logical statments that can be computed on. In some situations it is required that the rule set be complete in order for the algorithm to be able to find an valid solution. Other situations or application may allow for incomplete sets, so long as there there is human-computer feedback available to resolve non-haulting problems or infinite loops. Interpretation is the process of moving the rule-set through to the algorithm stage. The rule set schema and algorithm generally are selected in conjunction with one another to ensure compatability. The generation process is the output of the algorithm acting on the rule set leading to and intermediate media stage. The media stage can also take many forms as is determined as part of the process architecture. In design practice, it is common, although not essential, that the media takes on some type of graphics form. <em>Figure 2</em> uses color coded 3d models as a form of media in the iterateration</p>
+            <p>The idea stage is typically contained in a high-level description and is not machine interpretable or easily computable. The abstraction process moves data from the idea stage to the rule set stage by encapsulating the high-level problem statement into a set of discretizable rules. For some methods or algorithms such as constraint satisfaction as used in <em>Figure 2</em>, the idea is abstracted into formal logical statements that can be computed on. In some situations it is required that the rule set be complete in order for the algorithm to be able to find a valid solution. Other situations or applications may allow for incomplete sets, so long as there is human-computer feedback available to resolve non-halting problems or infinite loops. Interpretation is the process of moving the rule-set through to the algorithm stage. The rule set schema and algorithm generally are selected in conjunction with one another to ensure compatibility. The generation process is the output of the algorithm acting on the rule set leading to an intermediate media stage. The media stage can also take many forms as is determined as part of the process architecture. In design practice, it is common, although not essential, that the media takes on some type of graphics form. <em>Figure 2</em> uses color coded 3d models as a form of media in the iteration</p>
 
-            <p>The rule set, algorithm, media flow forms a single interation in the process, where the rule set is representing input parameters, and the media representing a solved output. While generative design is often considered to be computation dependant, it is important to remember that in this senario computation is not reuired. In fact it is very possible to do all stages of the iteration via analouge metheds. Computation merely serves as a means for accomodating more complicated rule sets, lengthy alorithms steps, and high fedelity media. Just as long division has be done by pen and paper, so can generative design. Nevertheless is is common to expect significant productivity by using computational methods through iterations. A key stage in moving from a single iteration into an iterative process is the optimizer stage. While a purely mathematical, or engineering based problem may opt for a software based optimizer, it tends to be in the case of design fields that human interation is required or prefered in this stage; although the designer is just conceptualy replacing the machine optimization mechanism. It is here that the designer/optimizer evaluates the media based off of some objective (or subjective) criteria and adjusts either the rule set or the algorithm through iterations; adapting and providing feedback into the system. The example in <em>Figure 2</em> is using objective energy and environmental simulation of the media to accept or reject interations and tune the rule set. This can and often is done through subjective and aesthetic evaluations as well.</p>
+            <p>The rule set, algorithm, media flow forms a single iteration in the process, where the rule set is representing input parameters, and the media representing a solved output. While generative design is often considered to be computation dependent, it is important to remember that in this scenario computation is not required. In fact it is very possible to do all stages of the iteration via analogue methods. Computation merely serves as a means for accommodating more complicated rule sets, lengthy algorithm steps, and high fidelity media. Just as long division has been done by pen and paper, so can generative design. Nevertheless it is common to expect significant productivity by using computational methods through iterations. A key stage in moving from a single iteration into an iterative process is the optimizer stage. While a purely mathematical, or engineering based problem may opt for a software based optimizer, it tends to be in the case of design fields that human interaction is required or preferred in this stage; although the designer is just conceptually replacing the machine optimization mechanism. It is here that the designer/optimizer evaluates the media based off of some objective (or subjective) criteria and adjusts either the rule set or the algorithm through iterations; adapting and providing feedback into the system. The example in <em>Figure 2</em> is using objective energy and environmental simulation of the media to accept or reject iterations and tune the rule set. This can and often is done through subjective and aesthetic evaluations as well.</p>
 
             <img src="img/iterative-design.jpg">
             <figure>Figure 2: Example of the adaptive-iterative approach to generative design solving a building programming problem in conceptual design</figure>
             <br/>
             
-            <p>The iterative cycle can in some cases become indefinite. It is dificult to say if or when and end-state wil ever be reached. Nevertheless, the intention is for the media to become more fine-tuned to satisfying evaluation criteria, and ultimatley may reach a state of approval or acceptance. Here the fabrication process brings the media into the final state as an artifact. In architecture or landscape architecture this could be the eventual built object or perhaps even a physical or digital model of it.</p>
+            <p>The iterative cycle can in some cases become indefinite. It is difficult to say if or when an end-state will ever be reached. Nevertheless, the intention is for the media to become more fine-tuned to satisfying evaluation criteria, and ultimately may reach a state of approval or acceptance. Here the fabrication process brings the media into the final state as an artifact. In architecture or landscape architecture this could be the eventual built object or perhaps even a physical or digital model of it.</p>
 
         </section>
 
         <h3>A Primer in Deep Learning</h3>
         <section>
-            <p>To provide a base understanding of deep learning, a technique part of the broader machine lerning field, this section will outline the core theory. Machine learning represents the field of study concerned with a range of algorithms, techniques, and statistical models known to impove their performance on specific tasks. In this sense, machine learning in its current state forms the model construction of a narrow artificial intelligence. Artificial intelligence is then concerned with not only the modeling of the environment, but the ability to decide, act, and interact with the environment based off of this internal model. Machine learning generally is concerned with creating reliable, accurate, and generalizable models of some phenomena, real or abstract, where the models are used for some specified prediction task. This could be as complex as predicting the outcome of certain events in an autonoumous vehicle example given an extensive aresenal of sensor information, or as straight forward as a linear regression prediction on the number of retweets Donald J Trump's next tweet will recieve given the corpus of all his previous tweets. In all cases the machine learning paradigm follows a similar pattern: (1) there exists some body of data discribing a phenomena of interest, (2) that data contains features (obvious or subtle) that signal the outcome of an event, and (3) the data can be encoded in a manner that exposes these signals. In cases where the features are rather apparent in the data, we can turn to more straight forward ML techniques such as linear and logistic regression. However, in cases where the features are not so obvious, more sophisticated metheds such as deep learning can be used. In deep learning, we are learning not only the relative weights of the features (as in regression) but also learning the features themselves. This ability with deep learning to learn the features along with their respective weights has brought on the recent wave of innovation in machine learning.</p>
+            <p>To provide a base understanding of deep learning, a technique part of the broader machine learning field, this section will outline the core theory. Machine learning represents the field of study concerned with a range of algorithms, techniques, and statistical models known to improve their performance on specific tasks. In this sense, machine learning in its current state forms the model construction of a narrow artificial intelligence. Artificial intelligence is then concerned with not only the modeling of the environment, but the ability to decide, act, and interact with the environment based off of this internal model. Machine learning generally is concerned with creating reliable, accurate, and generalizable models of some phenomena, real or abstract, where the models are used for some specified prediction task. This could be as complex as predicting the outcome of certain events in an autonomous vehicle example given an extensive arsenal of sensor information, or as straight forward as a linear regression prediction on the number of retweets Donald J Trump's next tweet will receive given the corpus of all his previous tweets. In all cases the machine learning paradigm follows a similar pattern: (1) there exists some body of data describing a phenomenon of interest, (2) that data contains features (obvious or subtle) that signal the outcome of an event, and (3) the data can be encoded in a manner that exposes these signals. In cases where the features are rather apparent in the data, we can turn to more straight forward ML techniques such as linear and logistic regression. However, in cases where the features are not so obvious, more sophisticated methods such as deep learning can be used. In deep learning, we are learning not only the relative weights of the features (as in regression) but also learning the features themselves. This ability with deep learning to learn the features along with their respective weights has brought on the recent wave of innovation in machine learning.</p>
 
             <img src="img/neuron.jpg" style="width:90%">
-            <figure>Figure 3: Biological Nueron Model</figure>
+            <figure>Figure 3: Biological Neuron Model</figure>
             <br/>
 
-            <p>To extend ML techniques and allow for feature learning, inspiration was taken from the biological model of the nueron as the atomic unit of cognition. <em>Figure 3</em> shows a rendered model of a biological nueron. Initial research into nueral science along side cybernetics and early artificial intelligence led to the development of generalized learning algorithms modeled after the biological nueron <em>in silico</em>. At inception, it was thought that AI development would progress quickly, however this was not the case as historic computation power was greatly undersized and unable to manage the memory and bandwidth requirements that would be on par with even the most simplest forms of biological life. Nevertheless, the presecptron model (<em>Figure 4</em>) still remains valid as one of the atomic units used in nueron networks.</p>
+            <p>To extend ML techniques and allow for feature learning, inspiration was taken from the biological model of the neuron as the atomic unit of cognition. <em>Figure 3</em> shows a rendered model of a biological neuron. Initial research into neural science along side cybernetics and early artificial intelligence led to the development of generalized learning algorithms modeled after the biological neuron <em>in silico</em>. At inception, it was thought that AI development would progress quickly, however this was not the case as historic computation power was greatly undersized and unable to manage the memory and bandwidth requirements that would be on par with even the simplest forms of biological life. Nevertheless, the perceptron model (<em>Figure 4</em>) still remains valid as one of the atomic units used in neuron networks.</p>
 
             <img src="img/perceptron.svg" style="width:60%">
             <figure>Figure 4: Computational Perceptron Model</figure>
             <br/>
 
-            <p>The perceptron model is a mathmatical formulation and abstraction of nueron. While the biological nueron uses complicated biochemical activation functions, the perception models this behavior using basic linear algebra. <em>Figure 4</em> depicts the basic input/output scheme of the perceptron, where some set of inputs, <em>x<sub>0</sub> - x<sub>n</sub></em> , are weighted, <em>w<sub>0</sub> - w<sub>n</sub></em> , to form a linear combination that then passes through some mathmetical activation function to form the output <em>y</em>. Historically, this activation function has been a sigmoid, however in the recent era of nueral network design, the choices in activation functions has greatly increased. The activation function determines the output signal of the perception. This simple model can allow for complex behavior to take shape on the output line, given a set of input signals and thier corrisponding weights. The single perceptron model was the state of the art in nueral networks for the majority of the 20<sup>th</sup> century.</p>
+            <p>The perceptron model is a mathematical formulation and abstraction of a neuron. While the biological neuron uses complicated biochemical activation functions, the perceptron models this behavior using basic linear algebra. <em>Figure 4</em> depicts the basic input/output scheme of the perceptron, where some set of inputs, <em>x<sub>0</sub> - x<sub>n</sub></em> , are weighted, <em>w<sub>0</sub> - w<sub>n</sub></em> , to form a linear combination that then passes through some mathematical activation function to form the output <em>y</em>. Historically, this activation function has been a sigmoid, however in the recent era of neural network design, the choices in activation functions has greatly increased. The activation function determines the output signal of the perceptron. This simple model can allow for complex behavior to take shape on the output line, given a set of input signals and their corresponding weights. The single perceptron model was the state of the art in neural networks for the majority of the 20<sup>th</sup> century.</p>
 
             <table style="width:100%">
                 <tr>
@@ -394,39 +393,39 @@
             <figure>Figure 5: Multi-Layer Perceptron Model</figure>
             <br/>
 
-            <p>The multi-layer perceptron model (MLP) was the next extension of the perceptron model and is still commonly used today. The MLP organized arrays of perceptrons into layers connecting the output signals of one layer to the input receptors of the next higher-level layer. When all inputs and outputs are connected between adjacent layers, the model is said to be fully connected. <em>Figure 5 - left</em> shows a 5-layer fully connected MLP. The first layer is known as the input layer, and the last layer the output layer. All layers between the first and the last are known as hidden layers due to their nature of not being connected to any input or output signal in the system model. <em>Figure 5 - right</em> shows a representation of the model when an input signal is applied to the input layer, in this example as a series of floating point decimals normalized between 0 and 1. As different values are set on each of the input lines, the signal propogates through the hidden layers and on to the output layer. <em>Figure 5 - right</em> highlights the individual perceptron based on its output level. For different configurations of inputs, different perceptrons will 'light up' and propogate different signals upward. It is not hard to image and in fact is the case that very complex output behavior can be achieved as the network archietcture increases in complexity, both by expanding the number of nuerons per layer as well as the number of layers in the system. The network architecture can also be tailored to accomodate different input and output specifications depending on the task. In this sense, the scope of the model is very narrow and specific.</p>
+            <p>The multi-layer perceptron model (MLP) was the next extension of the perceptron model and is still commonly used today. The MLP organized arrays of perceptrons into layers connecting the output signals of one layer to the input receptors of the next higher-level layer. When all inputs and outputs are connected between adjacent layers, the model is said to be fully connected. <em>Figure 5 - left</em> shows a 5-layer fully connected MLP. The first layer is known as the input layer, and the last layer the output layer. All layers between the first and the last are known as hidden layers due to their nature of not being connected to any input or output signal in the system model. <em>Figure 5 - right</em> shows a representation of the model when an input signal is applied to the input layer, in this example as a series of floating point decimals normalized between 0 and 1. As different values are set on each of the input lines, the signal propagates through the hidden layers and on to the output layer. <em>Figure 5 - right</em> highlights the individual perceptron based on its output level. For different configurations of inputs, different perceptrons will 'light up' and propagate different signals upward. It is not hard to imagine, and in fact is the case that very complex output behavior can be achieved as the network architecture increases in complexity, both by expanding the number of neurons per layer as well as the number of layers in the system. The network architecture can also be tailored to accommodate different input and output specifications depending on the task. In this sense, the scope of the model is very narrow and specific.</p>
 
-            <p>The ability to acheive complex behavior through a structure of atomic units is a feat in itself, but not very useful unless the system can achieve a desired complex behavior. In order to achieve some disired behavior or predicability in the model it must be trained. The weights of the perceptron and by extension the MLP models are the instruments that allow one to train the model. Considering that for some prediction task not all the inputs will be relevant or at least relatively relevant and so therefore we must be able to weight the reletive influence for a given input on the acting perceptron and this is done through back-propigation training. While the details of back-propigation are far too technical for this primer, the fundamental theory is rather straight forward. In training the model we are incrementally sending known data through the model and adjusting the model's weights until they produce a better prediction the next time around. When the known data point is applied to the model inputs, we will recieve some predicted output, if we know what the true output of the datapoint should be then we can measure the error of the model, or the difference between the true output and the predicted output. We then proceed to tune the weights of the model through gradient decent so that the predicted value is closer to the true value. As we continue to do this more times and for larger datasets, the model becomes a better predictor for the dataset as a whole, or the signals within it. If the dataset is representative of the phenomena of interest then the model is to some degree a predictor of that phenomena. The individual perceptrons are in essence learning features of the data latently, a very valuable tool when it is difficult to observe obvious patterns in the data naturally. The lower-level perceptrons are learning more fine-grained features, while the higher-level perceptron layers are learning more complex feature combinations.</p>
+            <p>The ability to achieve complex behavior through a structure of atomic units is a feat in itself, but not very useful unless the system can achieve a desired complex behavior. In order to achieve some desired behavior or predictability in the model it must be trained. The weights of the perceptron and by extension the MLP models are the instruments that allow one to train the model. Considering that for some prediction task not all the inputs will be relevant or at least relatively relevant and so therefore we must be able to weight the relative influence for a given input on the acting perceptron and this is done through back-propagation training. While the details of back-propagation are far too technical for this primer, the fundamental theory is rather straight forward. In training the model we are incrementally sending known data through the model and adjusting the model's weights until they produce a better prediction the next time around. When the known data point is applied to the model inputs, we will receive some predicted output, if we know what the true output of the datapoint should be then we can measure the error of the model, or the difference between the true output and the predicted output. We then proceed to tune the weights of the model through gradient descent so that the predicted value is closer to the true value. As we continue to do this more times and for larger datasets, the model becomes a better predictor for the dataset as a whole, or the signals within it. If the dataset is representative of the phenomena of interest then the model is to some degree a predictor of that phenomena. The individual perceptrons are in essence learning features of the data latently, a very valuable tool when it is difficult to observe obvious patterns in the data naturally. The lower-level perceptrons are learning more fine-grained features, while the higher-level perceptron layers are learning more complex feature combinations.</p>
 
             <img src="img/CNN.svg">
             <figure>Figure 6: Convolutional Neural Network Model</figure>
             <br/>
 
-            <p>The connvolutional neural network (CNN)is again a further extension of the neural network structure that is particularly relevant to regular matrix-like data types, such as images and video, etc. The motivation behind the CNN was largely brought about through uses in computer vision and object detection in images. In this context, we are interested in learning features within the images that perhaps would be able to predict something useful. For example, what features might one look for in an image of a building in order to know if it is a building, or a dog, or something else. Since the features may not consistently exist in one place in the image, or be displayed in one way, it is as if we would like to be able to squint or blur the image in a way and then recheck if we can still decern some valid feature. The basic atomic unit of the CNN is the pixel or cell, analogous to the perceptron in the MLP. And the basic connection between convolutional layers is the convolution. A convolution can best be thought of as a blurring filter (although blurring is just an example), where some adjacent set of pixels are grouped together, reweighted and used to construct some lower dimension image. Similar to the MLP, this is done in layers, and the CNN progressivley operates on blurrier or more convoluted images though higher-levels of the network. Training is handled in a similar way, except that instead of learning input weights, we are learning filter weights. The hidden layers are also learning features of the data. Lower-level layers are learning fine grained image features such as edges, boudries, and patterns. While higher-level layers are learning more complex textures or whole objects.</p>
+            <p>The convolutional neural network (CNN) is again a further extension of the neural network structure that is particularly relevant to regular matrix-like data types, such as images and video, etc. The motivation behind the CNN was largely brought about through uses in computer vision and object detection in images. In this context, we are interested in learning features within the images that perhaps would be able to predict something useful. For example, what features might one look for in an image of a building in order to know if it is a building, or a dog, or something else. Since the features may not consistently exist in one place in the image, or be displayed in one way, it is as if we would like to be able to squint or blur the image in a way and then recheck if we can still discern some valid feature. The basic atomic unit of the CNN is the pixel or cell, analogous to the perceptron in the MLP. And the basic connection between convolutional layers is the convolution. A convolution can best be thought of as a blurring filter (although blurring is just an example), where some adjacent set of pixels are grouped together, reweighted and used to construct some lower dimension image. Similar to the MLP, this is done in layers, and the CNN progressively operates on blurrier or more convoluted images through higher-levels of the network. Training is handled in a similar way, except that instead of learning input weights, we are learning filter weights. The hidden layers are also learning features of the data. Lower-level layers are learning fine grained image features such as edges, boundaries, and patterns. While higher-level layers are learning more complex textures or whole objects.</p>
 
-            <p>The convolutional neural network will form the basic building blocks and deep learning architecture that will be used thoughout this project. All the networks described in the methods section are built from the principles of CNNs.</p>
+            <p>The convolutional neural network will form the basic building blocks and deep learning architecture that will be used throughout this project. All the networks described in the methods section are built from the principles of CNNs.</p>
 
         </section>
 
         <h3>Conditional-Inference Design</h3>
         <section>
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <img src="img/conditional-inference-design-diagram.svg">
             <figure>Figure 7: Diagram of the conditional-inference approach to generative design</figure>
             <br/>
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <img src="img/dcgan.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <img src="img/dcgan2.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <img src="img/dcgan-results.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
         </section>
     </div>
@@ -442,17 +441,17 @@
         <h3>Deep Dream</h3>
         <section>
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <!-- Deep Dream Cover Image -->
             <img src="img/deep-dream-cover.jpg">
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <!-- Inception v4 Model -->
             <img src="img/inceptionV4.jpg">
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <!-- Feature Channel and Hidden Layers -->
             <table style="width:100%">
@@ -482,7 +481,7 @@
                 </tr>
             </table>
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
             <!-- Synthetic Images -->
             <table style="width:100%">
@@ -498,20 +497,20 @@
                 </tr>
             </table>
 
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
 
         </section>
 
         <!-- PIX 2 PIX -->
         <h3>Pix2Pix</h3>
         <section>
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
             <img src="img/image-to-image translation.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
             <img src="img/pix2pix1.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
             <img src="img/cycleGAN.jpg">
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
         </section>
 
     </div>
@@ -520,17 +519,17 @@
     <div class="break" id="research-methods">
         <h2>research methods</h2>
         <section>
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
         </section>
 
-        <h3>research methods</h3>
+        <!-- <h3>research methods</h3> -->
         <section>
-            <p>TODO</p>
+            <!-- <p>TODO</p> -->
         </section>
 
         <h3>Generative Adversarial Network Models</h3>
         <section>
-            <p>Intro text here to describe the models</p>
+            <!-- <p>Intro text here to describe the models</p> -->
             <img src="img/techStack.JPG">
             <!-- Model List -->
             <ul class="model-section">
@@ -7132,12 +7131,12 @@
     </div>
 
     <!-- SITE DESCRIPTION -->
-    <div class="break" id="site-description">
+    <!-- <div class="break" id="site-description">
         <h2>site description</h2>
         <section>
 
         </section>
-    </div>
+    </div> -->
 
     <!-- ANNOTATED BIBLIOGRAPHY -->
     <div class="break" id="annotated-bibliography">
@@ -7157,7 +7156,7 @@
                         Wright Steenson - <a href="https://www.amazon.com/gp/product/0262037068/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0"
                             target="_blank">The MIT Press, 2017</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- The Perceptron: A Probabilistic Model for Information Storage and Organization in The Brain -->
@@ -7166,7 +7165,7 @@
                         </em>F. Rosenblatt - <a href="http://citeseerx.ist.psu.edu/viewdoc/citations?doi=10.1.1.588.3775"
                             target="_blank">Psychological Review, 1958</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- An Urban Farming Paradigm Resilient to Energy Descent for Singapore -->
@@ -7175,7 +7174,7 @@
                         <a href="https://wowad.in/evolutionary-design-process/" target="_blank">Masters’ thesis,
                             National University of Singapore. 2012</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Inceptionism: Going Deeper into Neural Networks -->
@@ -7184,7 +7183,7 @@
                         Olah, Mike Tyka - <a href="https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html"
                             target="_blank">Google AI Blog. 2015</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
             </ul>
@@ -7198,7 +7197,7 @@
                     <p><em>Generative Adversarial Networks </em>Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza,
                         Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio - <a href="https://arxiv.org/abs/1406.2661"
                             target="_blank">arXiv:1406.2661</a> [stat.ML]</p>
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- NIPS 2016 Tutorial: Generative Adversarial Networks -->
@@ -7220,7 +7219,7 @@
                         Dosovitskiy, Jost Tobias Springenberg, Maxim Tatarchenko, Thomas Brox - <a href="https://arxiv.org/abs/1411.5928"
                             target="_blank">arXiv:1411.5928</a> [cs.CV]</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks -->
@@ -7229,7 +7228,7 @@
                         </em>Alec Radford, Luke Metz, Soumith Chintala - <a href="https://arxiv.org/abs/1511.06434"
                             target="_blank">arXiv:1511.06434</a> [cs.LG]</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets -->
@@ -7239,7 +7238,7 @@
                         Pieter Abbeel - <a href="https://arxiv.org/abs/1606.03657" target="_blank">arXiv:1606.03657</a>
                         [cs.LG]</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- 3D ShapeNets: A Deep Representation for Volumetric Shapes -->
@@ -7248,7 +7247,7 @@
                         Aditya Khosla, Fisher Yu, Linguang Zhang, Xiaoou Tang, Jianxiong Xiao - <a href="https://arxiv.org/abs/1406.5670"
                             target="_blank">arXiv:1406.5670</a> [cs.CV]</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Improved Techniques for Training GANs -->
@@ -7257,7 +7256,7 @@
                         Vicki Cheung, Alec Radford, Xi Chen - <a href="https://arxiv.org/abs/1606.03498" target="_blank">arXiv:1606.03498</a>
                         [cs.LG] 2016</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Deep Learning (Adaptive Computation and Machine Learning series) -->
@@ -7265,7 +7264,7 @@
                     <p><em>Deep Learning </em>Ian Goodfellow, Yoshua Bengio, Aaron Courville, Francis Bach - <a href="https://www.amazon.com/Deep-Learning-NONE-Ian-Goodfellow-ebook/dp/B01MRVFGX4"
                             target="_blank">The MIT Press. 2016</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Wasserstein GAN -->
@@ -7273,7 +7272,7 @@
                     <p><em>Wasserstein GAN </em>Martin Arjovsky, Soumith Chintala, Léon Bottou - <a href="https://arxiv.org/abs/1701.07875"
                             target="_blank">arXiv:1701.07875</a> [stat.ML] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- On Convergence and Stability of GANs -->
@@ -7282,7 +7281,7 @@
                         Kira - <a href="https://arxiv.org/abs/1705.07215" target="_blank">arXiv:1705.07215</a> [cs.AI]
                         2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Energy-based Generative Adversarial Network -->
@@ -7290,7 +7289,7 @@
                     <p><em>Energy-based Generative Adversarial Network </em>Junbo Zhao, Michael Mathieu, Yann LeCun -
                         <a href="https://arxiv.org/abs/1609.03126" target="_blank">arXiv:1609.03126</a> [cs.LG] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Least Squares Generative Adversarial Networks -->
@@ -7299,7 +7298,7 @@
                         Y.K. Lau, Zhen Wang, Stephen Paul Smolley - <a href="https://arxiv.org/abs/1611.04076" target="_blank">arXiv:1611.04076</a>
                         [cs.CV] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Improved Training of Wasserstein GANs -->
@@ -7308,7 +7307,7 @@
                         Vincent Dumoulin, Aaron Courville - <a href="https://arxiv.org/abs/1704.00028" target="_blank">arXiv:1704.00028</a>
                         [cs.LG] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Conditional Generative Adversarial Nets -->
@@ -7316,7 +7315,7 @@
                     <p><em>Conditional Generative Adversarial Nets </em>Mehdi Mirza, Simon Osindero - <a href="https://arxiv.org/abs/1411.1784"
                             target="_blank">arXiv:1411.1784</a> [cs.LG] 2014</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Conditional Image Synthesis With Auxiliary Classifier GANs -->
@@ -7325,7 +7324,7 @@
                         Olah, Jonathon Shlens - <a href="https://arxiv.org/abs/1610.09585" target="_blank">arXiv:1610.09585</a>
                         [stat.ML] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Boundary-Seeking Generative Adversarial Networks -->
@@ -7334,7 +7333,7 @@
                         Che, Adam Trischler, Kyunghyun Cho, Yoshua Bengio - <a href="https://arxiv.org/abs/1702.08431"
                             target="_blank">arXiv:1702.08431</a> [stat.ML] 2018</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- An Orchestrated Empirical Study on Deep Learning Frameworks and Platforms -->
@@ -7343,7 +7342,7 @@
                         Xiaofei Xie, Lei Ma, Qiang Hu, Ruitao Feng, Li Li, Yang Liu, Jianjun Zhao, Xiaohong Li - <a
                             href="https://arxiv.org/abs/1811.05187" target="_blank">arXiv:1811.05187</a> [cs.LG] 2018</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- A framework for remote sensing images processing using deep learning technique -->
@@ -7352,7 +7351,7 @@
                         Cresson - <a href="https://arxiv.org/abs/1807.06535" target="_blank">arXiv:1807.06535</a>
                         [cs.CV] 2018</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- The GAN Landscape: Losses, Architectures, Regularization, and Normalization -->
@@ -7361,7 +7360,7 @@
                         Kurach, Mario Lucic, Xiaohua Zhai, Marcin Michalski, Sylvain Gelly - <a href="https://arxiv.org/abs/1807.04720"
                             target="_blank">arXiv:1807.04720</a> [cs.LG] 2018</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Laplacian Smoothing Gradient Descent -->
@@ -7370,7 +7369,7 @@
                         Minh Pham, Alex Lin - <a href="https://arxiv.org/abs/1806.06317" target="_blank">arXiv:1806.06317</a>
                         [cs.LG] 2018</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Neural Networks for Beginners. A fast implementation in Matlab, Torch, TensorFlow -->
@@ -7379,7 +7378,7 @@
                         Giannini, Vincenzo Laveglia, Alessandro Rossi, Dario Zanca, Andrea Zugarini - <a href="https://arxiv.org/abs/1703.05298"
                             target="_blank">arXiv:1703.05298</a> [cs.LG] 2017</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- A Tour of TensorFlow -->
@@ -7387,7 +7386,7 @@
                     <p><em>A Tour of TensorFlow </em>Peter Goldsborough - <a href="https://arxiv.org/abs/1610.01178"
                             target="_blank">arXiv:1610.01178</a> [cs.LG] 2016</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
 
@@ -7403,7 +7402,7 @@
                         Aubry, Phillip Isola, Alexei A. Efros, Adrien Bousseau - <a href="https://arxiv.org/abs/1707.08390"
                             target="_blank">arXiv:1707.08390</a> [cs.GR]</p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
                 <!-- Computer-Generated Residential Building Layouts -->
@@ -7412,7 +7411,7 @@
                         Koltun - <a href="http://vladlen.info/publications/computer-generated-residential-building-layouts/"
                             target="_blank">ACM Transactions on Graphics 29(6), 2010</a></p>
 
-                    <p class="anno">TODO: annotation</p>
+                    <!-- <p class="anno">TODO: annotation</p> -->
                 </li>
 
 
@@ -7483,12 +7482,12 @@
     </div>
 
     <!-- GLOSSARY -->
-    <div class="break" id="glossary">
+    <!-- <div class="break" id="glossary">
         <h2>glossary</h2>
         <section>
 
         </section>
-    </div>
+    </div> -->
 
 </body>
 
