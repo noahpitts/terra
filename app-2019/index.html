@@ -1,0 +1,60 @@
+<!-- Served @ https://terragrid.z5.web.core.windows.net/ -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./css/index.css">
+
+    <script src='./lib/tf.min.js'></script>
+    <script src='./lib/three.min.js'></script>
+    <script src='./js/TopoViewer.js'></script>
+    <script src='./js/GridPainter.js'></script>
+    <script src='./js/SketchPainter.js'></script>
+    <script src='./js/CameraPainter.js'></script>
+    <script src='./js/ImagePainter.js'></script>
+    <script src='./js/STLExporter.js'></script>
+    <script src='./js/add.js'></script>
+    <script src='./index.js'></script>
+</head>
+
+<body>
+    <div id='header'>
+        <!-- TODO: DEV HEADER HERE -->
+    </div>
+    <div id='main-container'>
+        <div id='select-container'>
+            <div id='model-select-container'></div>
+            <div id='gen-select-container'></div>
+        </div>
+        <div id='app-container'>
+            <div id='control-container'>
+                <div class='container' id='input-select-container'></div>
+                <div class='container' id='input-view-container'></div>
+                <div class='container' id='input-control-container' height='40'></div>
+                <div class='container' id='model-view-container'></div>
+                <div class='container' id='topo-control-container'></div>
+            </div>
+            <div class='container' id='topo-view-container'></div>
+        </div>
+    </div>
+
+
+    <script>main();</script>
+
+    <!-- <script>
+        function testImage(id) {
+            img = document.getElementById(id);
+            terra.testPainter.context.drawImage(img, 0, 0);
+        }
+
+    </script> -->
+
+    <div id='footer'>
+        <!-- TODO: DEV FOOTER HERE -->
+        <!-- <img id='G2' src='./9.png' width="512" height="512" onclick="testImage('G2')">
+        <img id='G3' src='./17.png' width="512" height="512" onclick="testImage('G3')">
+        <img id='H3' src='./9-2.png' width="512" height="512" onclick="testImage('H3')"> -->
+    </div>
+
+</body>

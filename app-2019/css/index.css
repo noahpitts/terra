@@ -1,0 +1,130 @@
+#webcam-canvas {
+    -webkit-filter: grayscale(90%);
+    filter: grayscale(90%);
+}
+
+@import url('https://fonts.googleapis.com/css?family=Source+Code+Pro|Source+Sans+Pro|Source+Serif+Pro');
+
+body {
+    font-family: 'Source Code Pro', monospace;
+    background-color: #1E1E1E;
+    color: #E6E6E6;
+
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.35;
+    max-width: 2000px;
+}
+
+.hidden {
+    display: none;
+}
+
+#header {}
+
+#app {}
+
+#footer {}
+
+#app-container {
+}
+
+#control-container {
+    /* padding-top: 20px; */
+    float:left;
+    margin: auto;
+    /* display: inline-block; */
+}
+
+#topo-view-container {
+    /* padding-top: 20px; */
+    float: right;
+    margin: auto;
+    /* display: inline-block; */
+}
+
+.container {
+    padding-top: 10px;
+}
+
+/* STYLING FOR BUTTON TABS */
+
+.tab {
+    height: 40px;
+    color: rgb(240, 240, 240);
+    background-color: #1E1E1E;
+    border-radius: 0;
+    border-style: solid;
+    border-color: #1E1E1E;
+    border-width: 2px;
+    float: left;
+    outline: none;
+    cursor: pointer;
+    padding: auto;
+    font-size: 18px;
+    
+    margin: 0;
+}
+
+.tab:hover {
+    background-color: rgb(50, 50, 50);
+    border-color: rgb(50, 50, 50);
+}
+
+.tab.active {
+    background-color: #1EB4F0;
+    cursor: default;
+}
+
+.tab.model {
+    width: 11.11111%;
+}
+
+.tab.gen {
+    width: 9.09090909%;
+}
+
+.tab.gen.loading {
+    border-color: rgb(175, 175, 80);
+    cursor: progress;
+}
+
+.tab.gen.loading.active {
+    background-color: rgb(175, 175, 80);
+}
+
+.tab.gen.loaded {
+    border-color: #1EB4F0;
+    background-color: #1E1E1E;;
+    /* #1E1E1E; */
+}
+
+.tab.gen.loaded.active {
+    background-color: #1EB4F0;
+    cursor: default;
+}
+
+.tab.gen.error {
+    border-color: rgb(211, 119, 58);
+    cursor: progress;
+}
+
+.tab.gen.error.active {
+    background-color: rgb(211, 119, 58);
+}
+
+.tab.input-select {
+    width: 25%;
+}
+
+.tab.grid {
+    width: 20%;
+}
+
+.tab.sketch {
+    width: 20%;
+}
+
+.tab.topo {
+    width: 33.33333%;
+}
