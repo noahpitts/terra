@@ -69,21 +69,28 @@ function tidy() {
 }
 
 /* ---------- landscape ---------- */
-const land = $('land'); let gl = null, cam, scene, mesh, geo, orbit, tex, side, dirty = true;
+const land = $('land'); let gl = null, cam, scene, mesh, geo, orbit, tex, side, flat, lit, wires, dirty = true;
 try { gl = new THREE.WebGLRenderer({ canvas: land, antialias: true }); } catch { status('This browser can’t show 3D.'); }
 if (gl) {
-  gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.setClearColor(0x0b7fb5);
+  gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.setClearColor(0x1e1e1e);
   scene = new THREE.Scene(); cam = new THREE.PerspectiveCamera(32, 1, 1, 1000); cam.position.set(-92, 128, 178);
   orbit = new THREE.OrbitControls(cam, land); orbit.enablePan = false; orbit.enableZoom = false; orbit.minPolarAngle = .15; orbit.maxPolarAngle = 1.45; orbit.target.set(0, 2, 0); orbit.update();
   land.style.touchAction = 'pan-y'; orbit.addEventListener('change', () => { dirty = true; });
   scene.add(new THREE.HemisphereLight(0xd8efff, 0x35586b, .58)); const sun = new THREE.DirectionalLight(0xfff3dc, .6); sun.position.set(-90, 70, -60); scene.add(sun);
   geo = new THREE.PlaneGeometry(120, 120, N - 1, N - 1); geo.rotateX(-Math.PI / 2);
   tex = new THREE.CanvasTexture(Object.assign(document.createElement('canvas'), { width: SIZE, height: SIZE })); tex.anisotropy = 4;
-  mesh = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex })); scene.add(mesh);
+  const push = { map: tex, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 };
+  flat = new THREE.MeshBasicMaterial(push); lit = new THREE.MeshLambertMaterial(push);
+  mesh = new THREE.Mesh(geo, flat); scene.add(mesh);
+  // Triangle wireframe like the proposal's cover: every fifth row and column, plus diagonals
+  const g3 = new THREE.BufferGeometry(), li = [], S = 5; g3.setAttribute('position', geo.attributes.position);
+  const seg = (y0, x0, y1, x1) => { for (let k = 0; k < S; k++) li.push((y0 + (y1 - y0) * k / S) * N + x0 + (x1 - x0) * k / S, (y0 + (y1 - y0) * (k + 1) / S) * N + x0 + (x1 - x0) * (k + 1) / S); };
+  for (let y = 0; y < N; y += S) for (let x = 0; x < N; x += S) { if (x + S < N) seg(y, x, y, x + S); if (y + S < N) seg(y, x, y + S, x); if (x + S < N && y + S < N) seg(y, x + S, y + S, x); }
+  g3.setIndex(li); wires = new THREE.LineSegments(g3, new THREE.LineBasicMaterial({ color: 0x808080 })); wires.frustumCulled = false; scene.add(wires);
   // Skirt and base give the block its cut edges
   const g2 = new THREE.BufferGeometry(); g2.setAttribute('position', new THREE.BufferAttribute(new Float32Array(4 * N * 2 * 3), 3));
   const ix = []; for (let s = 0; s < 4; s++) for (let i = 0; i < N - 1; i++) { const a = (s * N + i) * 2; ix.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
-  g2.setIndex(ix); side = new THREE.Mesh(g2, new THREE.MeshBasicMaterial({ color: 0x0a4d6e, side: THREE.DoubleSide })); scene.add(side);
+  g2.setIndex(ix); side = new THREE.Mesh(g2, new THREE.MeshBasicMaterial({ color: 0x161616, side: THREE.DoubleSide })); scene.add(side);
   const fit = () => { const w = land.clientWidth, h = land.clientHeight; if (!w || !h) return; gl.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < 1.45 ? 2 * Math.atan(Math.tan(16 * Math.PI / 180) * 1.45 / (w / h)) * 180 / Math.PI : 32; cam.updateProjectionMatrix(); dirty = true; };
   const sizeWatch = new ResizeObserver(fit); sizeWatch.observe(land); fit();
   const tick = () => { if (dirty) { dirty = false; gl.render(scene, cam); } requestAnimationFrame(tick); }; tick();
@@ -110,16 +117,16 @@ function grow(t) {
 }
 $('height').oninput = () => shape(heights);
 function drape() {
-  if (!gl) return; const c = tex.image.getContext('2d'); c.globalAlpha = 1; c.fillStyle = '#f3f1ea'; c.fillRect(0, 0, SIZE, SIZE);
+  if (!gl) return; const c = tex.image.getContext('2d'); c.globalAlpha = 1; const w = $('wire').checked; mesh.material = w ? flat : lit; wires.visible = w; c.fillStyle = w ? '#1e1e1e' : '#dcdcdc'; c.fillRect(0, 0, SIZE, SIZE);
   if ($('drape').checked) {
     if (cur.kind === 'line') { // white line becomes blue on the pale ground
-      const d = px.getImageData(0, 0, SIZE, SIZE), a = d.data; for (let i = 0; i < a.length; i += 4) { a[i + 3] = a[i]; a[i] = 11; a[i + 1] = 127; a[i + 2] = 190; }
+      const d = px.getImageData(0, 0, SIZE, SIZE), a = d.data; for (let i = 0; i < a.length; i += 4) { a[i + 3] = a[i]; a[i] = 30; a[i + 1] = 180; a[i + 2] = 240; }
       const t = drape.t ||= Object.assign(document.createElement('canvas'), { width: SIZE, height: SIZE }); t.getContext('2d').putImageData(d, 0, 0); c.drawImage(t, 0, 0);
-    } else { c.globalAlpha = .28; c.drawImage(pad, 0, 0); c.globalAlpha = 1; }
+    } else { c.globalAlpha = w ? .3 : .28; c.drawImage(pad, 0, 0); c.globalAlpha = 1; }
   }
   tex.needsUpdate = true; dirty = true;
 }
-$('drape').onchange = drape;
+$('drape').onchange = $('wire').onchange = drape;
 // Two soft passes, so 8-bit steps and speckle don't show in the surface
 function smooth(a) {
   const w = [1, 4, 6, 4, 1], b = new Float32Array(a.length), o = new Float32Array(a.length), cl = v => v < 0 ? 0 : v > N - 1 ? N - 1 : v;
@@ -179,7 +186,7 @@ async function example() {
   rise(smooth(Float32Array.from({ length: N * N }, (_, i) => d[4 * i] / 255))); status('Example');
 }
 function shades() {
-  const L = cur.kind === 'line' ? [[255, 'Draw'], [0, 'Erase']] : cur.c === 2 ? [[255, 'High'], [0, 'Low']] : cur.kind === 'grid' ? [[255, 'High'], [170, ''], [85, ''], [0, 'Low']] : [[255, ''], [191, ''], [128, ''], [64, ''], [0, '']];
+  const L = cur.kind === 'line' ? [[255, 'draw'], [0, 'erase']] : cur.c === 2 ? [[255, 'high'], [0, 'low']] : cur.kind === 'grid' ? [[255, 'high'], [170, ''], [85, ''], [0, 'low']] : [[255, ''], [191, ''], [128, ''], [64, ''], [0, '']];
   shade = L[0][0]; $('shades').replaceChildren(...L.map(([v, t]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; if (!t) b.setAttribute('aria-label', `Grey ${Math.round(v / 2.55)}%`); b.style.setProperty('--c', grey(v)); b.setAttribute('aria-pressed', v === shade);
     b.onclick = () => { shade = v; for (const o of $('shades').children) o.setAttribute('aria-pressed', o === b); }; return b; }));
 }

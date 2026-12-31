@@ -15,14 +15,18 @@
 <link rel="stylesheet" href="terra.css">
 </head>
 <body>
+<nav aria-label="Terra">
+  <a class="home" href="./">terra</a>
+  <div><a href="terra-thesis.pdf">thesis</a><a href="proposal/">proposal</a><a href="https://github.com/noahpitts/terra">code</a></div>
+</nav>
 <header>
-  <h1>Terra</h1>
-  <p>Draw a stream, and a landscape rises around it. A thesis from 2019.</p>
+  <h1>terra</h1>
+  <p class="lede">Draw a stream, and a landscape rises around it. A thesis from 2019.</p>
 </header>
 
 <section id="tool" aria-label="Terrain drawing tool">
   <div class="draw">
-    <label class="pick" for="model">Draw with
+    <label class="pick" for="model">draw with
       <select id="model"></select>
     </label>
     <div class="pad">
@@ -31,12 +35,12 @@
     </div>
     <p id="hint"></p>
     <div class="row" id="shades" role="group" aria-label="Brush shade"></div>
-    <label class="slide" id="sizebox" for="size">Brush size <input id="size" type="range" min="2" max="60" value="8"></label>
+    <label class="slide" id="sizebox" for="size">brush size <input id="size" type="range" min="2" max="60" value="8"></label>
     <div class="row">
-      <button id="undo" type="button">Undo</button>
-      <button id="clear" type="button">Clear</button>
-      <button id="example" type="button">Example</button>
-      <button id="upload" type="button">Use an image</button>
+      <button id="undo" type="button">undo</button>
+      <button id="clear" type="button">clear</button>
+      <button id="example" type="button">example</button>
+      <button id="upload" type="button">use an image</button>
       <input id="file" type="file" accept="image/*" hidden>
     </div>
   </div>
@@ -44,10 +48,11 @@
     <div class="stage"><canvas id="land" aria-label="The landscape in 3D. Drag to turn it."></canvas></div>
     <p id="status" role="status"></p>
     <div class="over">
-      <label class="slide" for="height">Height <input id="height" type="range" min="4" max="70" value="26"></label>
-      <label class="check"><input id="drape" type="checkbox" checked> Show drawing</label>
-      <button id="stl" type="button">Save for 3D printing</button>
-      <button id="png" type="button">Save height map</button>
+      <label class="slide" for="height">height <input id="height" type="range" min="4" max="70" value="26"></label>
+      <label class="check"><input id="drape" type="checkbox" checked> drawing</label>
+      <label class="check"><input id="wire" type="checkbox" checked> wireframe</label>
+      <button id="stl" type="button">3D print file</button>
+      <button id="png" type="button">height map</button>
     </div>
   </div>
 </section>
@@ -55,17 +60,17 @@
 <main>
   <section class="two">
     <div>
-      <h2>From before the AI boom</h2>
+      <h2>from before the AI boom</h2>
       <p>I made Terra in 2019, more than three years before ChatGPT. What AI might be good for in design was still an open question. This was my attempt at an answer: give it a drawing, not a command.</p>
     </div>
     <div>
-      <h2>Small models, one trick each</h2>
+      <h2>one trick each</h2>
       <p>Each of the nine models learned a single skill from a single square of mountains. There’s no chat and no prompt, and it all runs on your own device. The page is new. The models are the ones I trained in 2019, stored more compactly.</p>
     </div>
   </section>
 
   <section>
-    <h2>Nine ways to describe the same ground</h2>
+    <h2>nine ways to describe the same ground</h2>
     <p>Each drawing on top went into a different trained model. The heights beneath are what came back, with white as high ground. Pick one to open it above.</p>
     <div id="nine"></div>
     <p class="small">I drew the first five. The other four were made from USGS elevation data for Bay Area hills, which the models never trained on.</p>
@@ -73,28 +78,37 @@
 
   <section class="two">
     <div>
-      <h2>Why I made it</h2>
+      <h2>why I made it</h2>
       <p>Most tools for shaping land make you spell out how: draw every contour, script every surface. I wanted a designer to say <em>what</em> they were after, with a rough sketch, and have the machine work out a landform that could believably exist.</p>
       <p>So I took a square of the Sierra Nevada around Yosemite and drew it nine ways: as streams, contours, shading, and coarse grids. Then I trained nine image-to-image networks to run each drawing backwards, into heights.</p>
     </div>
     <div>
-      <h2>What it’s good for, and what it isn’t</h2>
+      <h2>what it’s good for</h2>
       <p>It’s an instrument for finding forms. Rotate a sketch and you get a different valley. Draw a volcano and you get one, though there are none in the training ground.</p>
       <p>It isn’t a surveyor. The heights have no real scale, so you couldn’t grade a site from them.</p>
     </div>
   </section>
 
   <section>
-    <h2>How well it holds up on new ground</h2>
+    <h2>how well it holds up on new ground</h2>
     <p>In 2026 eight of the models were tested on 60 pieces of the Sierra they had never seen. The bars show how closely their landforms followed the real ones. A full bar would be a perfect match.</p>
     <div id="bars"></div>
     <p class="small">On ground they trained on, every model scored 0.95 or higher, so most of them were remembering. Aspect learned something that travels. The grid scores need a caution: a plain blur of the grid does about as well, and what the model adds is texture. Streams weren’t tested, because there was no stream map for the new ground.</p>
   </section>
+
+  <section>
+    <h2>read more</h2>
+    <ul class="links">
+      <li><a href="terra-thesis.pdf"><b>thesis</b>Machine learning techniques for topographic form making. 68 pages, PDF, 7.6 MB, 2019.</a></li>
+      <li><a href="proposal/"><b>proposal</b>The research plan from December 2018, before any of it was built.</a></li>
+      <li><a href="https://github.com/noahpitts/terra"><b>code</b>The original app and training scripts, along with this page.</a></li>
+    </ul>
+  </section>
 </main>
 
 <footer>
-  <p><b>Noah Pitts</b>, Master of Architecture and Master of Landscape Architecture thesis, UC Berkeley, 2019: <em>Machine learning techniques for topographic form making</em>. Committee: Richard Hindle (chair), Kyle Steinfeld and Nicholas de Monchaux.</p>
-  <p>Method: pix2pix (Isola and others, 2017). Elevation data: U.S. Geological Survey. Runs in your browser with TensorFlow.js and three.js. Your drawings never leave your device. <a href="proposal/">Read the 2018 proposal</a> or <a href="https://github.com/noahpitts/terra">see the code</a>.</p>
+  <p><b>Noah Pitts</b> (Justin Pitts on the thesis), Master of Architecture and Master of Landscape Architecture thesis, UC Berkeley, 2019: <em>Machine learning techniques for topographic form making</em>. Committee: Richard Hindle (chair), Kyle Steinfeld and Nicholas de Monchaux.</p>
+  <p>Method: pix2pix (Isola and others, 2017). Elevation data: U.S. Geological Survey. Runs in your browser with TensorFlow.js and three.js. Your drawings never leave your device.</p>
 </footer>
 <script src="lib/three.min.js"></script>
 <script src="lib/OrbitControls.js"></script>
